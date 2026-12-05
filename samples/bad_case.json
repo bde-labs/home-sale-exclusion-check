@@ -1,0 +1,35 @@
+{
+  "filing": "single",
+  "sale_date": "2025-01-01",
+  "amount_realized": "700000.00",
+  "adjusted_basis": "380000.00",
+  "depreciation_after_1997_05_06": "20000.00",
+  "owners": [
+    {
+      "id": "A",
+      "ownership": [
+        [
+          "2020-01-01",
+          "2025-01-01"
+        ]
+      ],
+      "use": [
+        [
+          "2022-01-01",
+          "2024-01-01"
+        ]
+      ]
+    }
+  ],
+  "nonuse_exceptions": [],
+  "partial_reason": "none",
+  "measure": "days",
+  "stated": {
+    "gain": "320000.00",
+    "recapture": "0.00",
+    "nonqualified_gain": "120000.00",
+    "max_exclusion": "250000.00",
+    "excluded": "180000.00",
+    "taxable": "140000.00"
+  }
+}
